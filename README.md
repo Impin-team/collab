@@ -8,7 +8,14 @@ The need was to edit the same level easely without a whole server configuration 
 
 ## Installation
 
-```TBD```
+You need Unreal Engine 5.8 and a C++ project. It's an editor-only plugin.
+
+1. Download the latest release and unzip it.
+2. Move the folder into your project's `Plugins` folder and name it `Collab` (`YourProject/Plugins/Collab`).
+3. Close the editor, open your project's `.sln` in Visual Studio and build the `Development Editor` configuration.
+4. Open the project: the plugin is enabled.
+
+To update, replace the `Collab` folder with the new release and build again **with the editor closed**. Never use Live Coding after updating the plugin, it crashes when classes change.
 
 ## Usage
 
